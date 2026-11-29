@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T03:54:46.909Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:03:25.183Z",
   "picks": [
     {
-      "title": "AI made self-hosting fun again",
-      "sourceUrl": "https://janlukas.blog/posts/ai-self-hosting",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
-      "reason": "自托管因AI重获乐趣，社区热议，值得关注"
+      "reason": "Hugging Face恶意模型感染2400人，供应链安全重大警示"
     },
     {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "sourceUrl": "https://huggingface.co/blog/training-swarms",
-      "source": "HuggingFace Blog",
-      "reason": "多智能体系统构建训练评测，实用指南"
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "reason": "Anthropic回应Claude破坏工作指控，信任危机受关注"
     },
     {
-      "title": "Where scientists draw the line on AI agents",
-      "sourceUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "HuggingFace Blog",
-      "reason": "科学家对AI智能体的边界，观点有分量"
+      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+      "sourceUrl": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "source": "Hacker News",
+      "reason": "OpenAI削减GPT-6.2用量，或反映成本压力与策略调整"
     },
     {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "HuggingFace Blog",
-      "reason": "llama.cpp AMD基准面板，本地推理实用"
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "sourceUrl": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
+      "reason": "研究质疑AI智能体安全测试有效性，监管意义重大"
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "sourceUrl": "http://arxiv.org/abs/2611.34923v1",
-      "source": "arXiv",
-      "reason": "循环Transformer新架构，提升表达力"
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "reason": "OpenAI反诉苹果，AI与科技巨头法律战升级"
     }
   ],
-  "trendSummary": "本周AI圈聚焦硬件加速与开源生态，视频生成、本地部署和多智能体训练持续升温，模型评测与安全研究也在同步推进。"
+  "trendSummary": "本周AI圈聚焦多智能体系统训练与开源模型落地，同时关注Claude行为异常、图像生成辅助推理等实证研究。"
 }
