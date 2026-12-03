@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T10:56:26.005Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:33:32.768Z",
   "picks": [
     {
-      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-      "sourceUrl": "http://arxiv.org/abs/2611.41874v1",
-      "source": "arXiv",
-      "reason": "手机端运行1770亿参数模型，百万上下文，端侧AI重大突破"
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "reason": "Gemini API支持对话中动态更新指令与工具，开发者实用性强"
     },
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "reason": "MedGemma 2发布，最强开源医疗AI模型，行业影响大"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
       "source": "HuggingFace Blog",
-      "reason": "HuggingFace开源生态半年度报告，行业风向标"
+      "reason": "Molmo 3为开源VLM引入3D理解与定位，能力突破"
     },
     {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "sourceUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "source": "NVIDIA",
-      "reason": "NVIDIA将无线网络升级为物理AI平台，战略意义大"
+      "title": "How we measure alignment",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "reason": "OpenAI详解对齐度量方法，关乎前沿模型安全治理"
     },
     {
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "sourceUrl": "http://arxiv.org/abs/2611.41906v1",
-      "source": "arXiv",
-      "reason": "从复杂度理论解释Muon优于SGD，训练优化重要进展"
-    },
-    {
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "sourceUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "source": "NVIDIA",
-      "reason": "NVIDIA联手医疗巨头加速生物医学研究，落地价值高"
+      "title": "Containing AI agents with honeytokens",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic用蜜罐约束AI智能体，安全实践值得关注"
     }
   ],
-  "trendSummary": "英伟达本周全面发力，从无线网络、医疗到机器人与本地AI系统，推动物理AI落地；开源生态与智能体训练优化研究同步升温。"
+  "trendSummary": "本周AI圈聚焦医疗与安全：Gemma、Molmo等开源模型加速落地，智能体防护与对齐研究升温。"
 }
