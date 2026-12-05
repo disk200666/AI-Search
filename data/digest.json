@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:33:32.768Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T03:39:16.361Z",
   "picks": [
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "reason": "Gemini API支持对话中动态更新指令与工具，开发者实用性强"
-    },
-    {
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "source": "Google Research",
-      "reason": "MedGemma 2发布，最强开源医疗AI模型，行业影响大"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
       "source": "HuggingFace Blog",
-      "reason": "Molmo 3为开源VLM引入3D理解与定位，能力突破"
+      "reason": "Qwen 4端侧智能突破，开源生态重要进展"
     },
     {
-      "title": "How we measure alignment",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "reason": "OpenAI详解对齐度量方法，关乎前沿模型安全治理"
-    },
-    {
-      "title": "Containing AI agents with honeytokens",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic用蜜罐约束AI智能体，安全实践值得关注"
+      "reason": "Anthropic前沿能力评估方法论，治理风向标"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "sourceUrl": "http://arxiv.org/abs/2612.06312v1",
+      "source": "arXiv",
+      "reason": "视频扩散世界模型50 GPU小时训练，效率突破"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "reason": "Codex企业落地实证，3个月工作2天完成"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "reason": "OpenAI扩大加州政府AI接入，公共部门标杆"
     }
   ],
-  "trendSummary": "本周AI圈聚焦医疗与安全：Gemma、Molmo等开源模型加速落地，智能体防护与对齐研究升温。"
+  "trendSummary": "本周AI圈聚焦模型能力评估与端侧落地，推理训练和物理AI持续突破，企业应用加速向公共服务与医疗等实际场景渗透。"
 }
