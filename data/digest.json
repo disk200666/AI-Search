@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:39:16.361Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:15:29.786Z",
   "picks": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "sourceUrl": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "reason": "AI或重现NSA 2015年已知密码攻击，安全影响重大"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "reason": "Anthropic与OpenAI联合声明密码学进展，行业罕见"
+    },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "sourceUrl": "https://huggingface.co/blog/qwen4",
       "source": "HuggingFace Blog",
-      "reason": "Qwen 4端侧智能突破，开源生态重要进展"
+      "reason": "Qwen 4发布，端侧前沿智能，开发者关注度高"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic前沿能力评估方法论，治理风向标"
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "source": "Google Research",
+      "reason": "无需标注推理链训练推理模型，方法有突破性"
     },
     {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "sourceUrl": "http://arxiv.org/abs/2612.06312v1",
-      "source": "arXiv",
-      "reason": "视频扩散世界模型50 GPU小时训练，效率突破"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "reason": "Codex企业落地实证，3个月工作2天完成"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "reason": "OpenAI扩大加州政府AI接入，公共部门标杆"
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "source": "Berkeley AI Research",
+      "reason": "BAIR探讨大模型超人类进展的领域与发现路径"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型能力评估与端侧落地，推理训练和物理AI持续突破，企业应用加速向公共服务与医疗等实际场景渗透。"
+  "trendSummary": "本周AI圈聚焦模型能力评估与推理训练新方法，同时关注安全对齐、边缘物理模型及公共服务落地。"
 }
