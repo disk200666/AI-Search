@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:44:11.791Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:46:24.571Z",
   "picks": [
     {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "NVIDIA",
-      "reason": "NVIDIA开放模型邀研究者跨领域突破，产业影响大"
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "sourceUrl": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "reason": "卫星可测数据中心污染，环境监管意义重大"
     },
     {
-      "title": "Can coding agents accelerate social science?",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic探讨编码智能体加速社会科学，议题前沿"
+      "reason": "Claude发现矮行星候选，AI科研应用里程碑"
     },
     {
-      "title": "Post-quantum SSH on the Hub",
-      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "HuggingFace Blog",
-      "reason": "HuggingFace Hub部署后量子SSH，安全实践重要"
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "sourceUrl": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT News",
+      "reason": "降低深度学习内存与功耗，部署实用价值高"
     },
     {
-      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
-      "sourceUrl": "http://arxiv.org/abs/2612.11563v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "sourceUrl": "http://arxiv.org/abs/2612.13673v1",
       "source": "arXiv",
-      "reason": "从神经科学解释LLM幻觉构造，视角新颖"
+      "reason": "评估AI说服与谈判，关乎AI社会影响治理"
     },
     {
-      "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
-      "sourceUrl": "http://arxiv.org/abs/2612.11547v1",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "sourceUrl": "http://arxiv.org/abs/2612.13660v1",
       "source": "arXiv",
-      "reason": "系统讨论如何确证AI安全，方法论价值高"
+      "reason": "解释深度学习泛化之谜，理论意义重要"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型安全与评估，从幻觉机理到安全监控，同时关注资源可见性对使用行为的影响，开源模型与编码智能体加速跨领域探索。"
+  "trendSummary": "本周AI热点聚焦高效低耗模型部署、科学发现（如用Claude找矮行星）及智能体说服与因果推理等基础研究，同时关注数据中心污染监测与科学检索工具标准化。"
 }
