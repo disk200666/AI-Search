@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:24:55.854Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:34:50.854Z",
   "picks": [
     {
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic揭示预训练数据与模型失配的关联，安全议题关键"
+      "reason": "Anthropic探讨递归自我改进，直指AI进展核心议题"
     },
     {
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-      "sourceUrl": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "source": "MIT News",
-      "reason": "MIT发现数据中心污染可太空监测，环保意义重大"
+      "title": "Understanding the acceleration in AI capabilities",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+      "source": "Anthropic",
+      "reason": "解析AI能力加速现象，关乎行业节奏判断"
     },
     {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "sourceUrl": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "reason": "AlgoPilot引导LLM选择解题策略，推理能力新突破"
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "sourceUrl": "http://arxiv.org/abs/2612.17333v1",
+      "source": "arXiv",
+      "reason": "智能体能否自主做AI研究，前沿且具颠覆性"
     },
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "reason": "Google AI Ultra接入编码代理，开发者生态扩展"
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic更新对齐与研发风险评估，安全风向标"
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "HuggingFace Blog",
-      "reason": "QVAC多语言语音识别升级，端到GPU覆盖更广"
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "Microsoft Research",
+      "reason": "微软NeurIPS 2026研究布局，把握学术前沿"
     }
   ],
-  "trendSummary": "本周AI圈聚焦推理优化与多模态语音识别，同时关注预训练数据对齐风险及数据中心污染问题，小模型本地部署与自主研究也成热点。"
+  "trendSummary": "本周 AI 圈聚焦能力加速与递归自我改进的讨论，同时关注智能体自动化研究、对齐风险更新及大规模数据基础设施。"
 }
