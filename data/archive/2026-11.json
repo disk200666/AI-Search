@@ -14338,7 +14338,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 20,
     "firstSeen": "2026-11-06T02:27:12.456Z",
     "fetchedAt": null,
     "tier": 2
@@ -32286,7 +32286,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 1
@@ -32778,7 +32778,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-13T02:38:02.842Z",
     "fetchedAt": null,
     "tier": 1
@@ -38108,7 +38108,7 @@
     "origin": "github",
     "aiNote": "通用智能体在沙箱中自由调用工具，标志AI从对话走向自主执行任务。",
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-15T01:56:33.831Z",
     "fetchedAt": null,
     "tier": 2
@@ -39090,7 +39090,7 @@
     "origin": "github",
     "aiNote": "开源工具扫描代理配置，助你绕过限制访问Gemini，值得关注。",
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-16T02:09:40.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -39215,7 +39215,7 @@
     "origin": "github",
     "aiNote": "代理配置合规性检测工具出现，折射出区域限制与用户绕过需求间的持续博弈。",
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-16T02:09:40.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -39556,7 +39556,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-16T02:09:40.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -41670,7 +41670,7 @@
       "worktrees",
       "Rust"
     ],
-    "engagement": 443,
+    "engagement": 444,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -44559,7 +44559,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-18T03:42:58.353Z",
     "fetchedAt": null,
     "tier": 2
@@ -47297,7 +47297,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:29:25.891Z",
     "fetchedAt": null,
     "tier": 1
@@ -47760,7 +47760,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:29:25.891Z",
     "fetchedAt": null,
     "tier": 1
@@ -47879,7 +47879,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:29:25.891Z",
     "fetchedAt": null,
     "tier": 1
@@ -49321,7 +49321,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-19T03:29:25.891Z",
     "fetchedAt": null,
     "tier": 2
@@ -49819,7 +49819,7 @@
       "inference",
       "Python"
     ],
-    "engagement": 3363,
+    "engagement": 3373,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58347,7 +58347,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 5481,
+    "engagement": 5543,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58397,7 +58397,7 @@
       "antigravity",
       "JavaScript"
     ],
-    "engagement": 209,
+    "engagement": 213,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -60767,7 +60767,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-24T06:04:39.438Z",
     "fetchedAt": null,
     "tier": 2
@@ -61506,7 +61506,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 226,
+    "engagement": 240,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61684,7 +61684,7 @@
       "android",
       "Python"
     ],
-    "engagement": 4378,
+    "engagement": 4427,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -62398,7 +62398,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "实体控件可被AI动态重编程，交互从固定走向可编排，值得关注。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 1
@@ -64568,7 +64568,7 @@
       "ai-team",
       "TypeScript"
     ],
-    "engagement": 961,
+    "engagement": 967,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -68010,12 +68010,12 @@
       "deepseek",
       "Python"
     ],
-    "engagement": 209,
+    "engagement": 210,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 21,
     "firstSeen": "2026-11-26T04:10:18.689Z",
     "fetchedAt": null,
     "tier": 2
@@ -69015,7 +69015,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-27T04:15:38.811Z",
     "fetchedAt": null,
     "tier": 2
@@ -71639,12 +71639,12 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 7089,
+    "engagement": 7230,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-28T03:54:38.107Z",
     "fetchedAt": null,
     "tier": 2
@@ -74315,7 +74315,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1317,
+    "engagement": 1321,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,

@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:51:45.891Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:40:22.714Z",
   "picks": [
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "reason": "GPT-6实战发现146个Firefox漏洞，AI安全应用里程碑"
-    },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "Hacker News",
-      "reason": "开放权重模型存亡之争，政策与产业博弈焦点"
+      "reason": "开放权重模型存亡之争，政策冲突最值得关注"
     },
     {
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "sourceUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "source": "Google Research",
-      "reason": "十年百万次AI眼病筛查，医疗落地典范"
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "reason": "GPT-6 Cyber实战发现146个Firefox漏洞"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "reason": "GPT-6.3 Astra发布，前沿模型竞争新节点"
+    },
+    {
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic谈递归自我改进与AI进展节奏"
     },
     {
       "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
       "sourceUrl": "http://arxiv.org/abs/2612.17333v1",
       "source": "arXiv",
-      "reason": "智能体能否自主训练语言模型，前沿探索"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "reason": "DeepMind用AI缓解电网拥堵，能源应用务实"
+      "reason": "智能体能否自动化AI研究，触及核心议题"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型迭代与安全治理，GPT新版本、开源模型监管争议升温，AI在漏洞修复和医疗筛查落地加速，多模态与数据基础设施持续演进。"
+  "trendSummary": "本周AI圈聚焦模型安全与治理争议，从开源模型监管博弈到对齐风险更新，同时AI在漏洞挖掘、医疗筛查和电网调度等落地应用持续深化。"
 }
