@@ -15323,7 +15323,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 15,
+    "heat": 14,
     "firstSeen": "2026-11-10T04:07:40.104Z",
     "fetchedAt": null,
     "tier": 2
@@ -29416,7 +29416,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 18,
     "firstSeen": "2026-11-12T03:00:44.949Z",
     "fetchedAt": null,
     "tier": 2
@@ -29505,7 +29505,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-12T03:00:44.949Z",
     "fetchedAt": null,
     "tier": 2
@@ -35164,7 +35164,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-14T02:27:21.612Z",
     "fetchedAt": null,
     "tier": 2
@@ -38290,7 +38290,7 @@
     "origin": "hackernews",
     "aiNote": "极简实现揭示大模型架构本质，是学习与复现的绝佳范本。",
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-15T01:56:33.831Z",
     "fetchedAt": null,
     "tier": 2
@@ -49819,12 +49819,12 @@
       "inference",
       "Python"
     ],
-    "engagement": 3386,
+    "engagement": 3401,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-22T02:14:28.306Z",
     "fetchedAt": null,
     "tier": 2
@@ -51728,7 +51728,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-20T03:17:20.466Z",
     "fetchedAt": null,
     "tier": 2
@@ -53958,7 +53958,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "谷歌Duplex进化为Gemini代打电话，AI语音助手从订餐扩展到商业服务，人机交互边界再拓宽。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-21T03:13:49.127Z",
     "fetchedAt": null,
     "tier": 1
@@ -54098,7 +54098,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "语音与视觉融合让模型更懂人类，补齐多模态感知短板是关键看点。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-21T03:13:49.127Z",
     "fetchedAt": null,
     "tier": 1
@@ -54467,7 +54467,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 26,
     "firstSeen": "2026-11-21T03:13:49.127Z",
     "fetchedAt": null,
     "tier": 2
@@ -55090,7 +55090,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-21T03:13:49.127Z",
     "fetchedAt": null,
     "tier": 2
@@ -56219,7 +56219,7 @@
       "embodied-ai",
       "Python"
     ],
-    "engagement": 49,
+    "engagement": 46,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58347,7 +58347,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 5609,
+    "engagement": 5723,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61506,7 +61506,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 262,
+    "engagement": 281,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61684,7 +61684,7 @@
       "android",
       "Python"
     ],
-    "engagement": 4475,
+    "engagement": 4681,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -62398,7 +62398,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "实体控件可被AI动态重编程，交互从固定走向可编排，值得关注。",
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 1
@@ -62822,7 +62822,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 1
@@ -62958,7 +62958,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 2
@@ -64568,12 +64568,12 @@
       "ai-team",
       "TypeScript"
     ],
-    "engagement": 973,
+    "engagement": 981,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 2
@@ -66746,7 +66746,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-26T04:10:18.689Z",
     "fetchedAt": null,
     "tier": 2
@@ -66860,7 +66860,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-26T04:10:18.689Z",
     "fetchedAt": null,
     "tier": 2
@@ -66963,7 +66963,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-26T04:10:18.689Z",
     "fetchedAt": null,
     "tier": 1
@@ -70508,7 +70508,7 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 299,
+    "engagement": 301,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -71639,12 +71639,12 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 7791,
+    "engagement": 8467,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-28T03:54:38.107Z",
     "fetchedAt": null,
     "tier": 2
@@ -73255,7 +73255,7 @@
     "origin": "hackernews",
     "aiNote": "API密钥泄露即可能封号，暴露谷歌安全机制的严苛与用户风险的失衡。",
     "image": null,
-    "heat": 18,
+    "heat": 17,
     "firstSeen": "2026-11-30T03:27:15.954Z",
     "fetchedAt": null,
     "tier": 2
@@ -74315,12 +74315,12 @@
       "llm",
       "Python"
     ],
-    "engagement": 1328,
+    "engagement": 1339,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-11-30T03:27:15.954Z",
     "fetchedAt": null,
     "tier": 2

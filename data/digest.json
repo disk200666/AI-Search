@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:59:49.844Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:02:08.927Z",
   "picks": [
     {
-      "title": "GPT-6.3 Astra",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "reason": "GPT-6.3 Astra发布，前沿模型动态最受关注"
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "HuggingFace Blog",
+      "reason": "8GB Jetson实机跑仿真学技能，边缘机器人落地样本"
     },
     {
-      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-      "sourceUrl": "http://arxiv.org/abs/2612.19037v1",
-      "source": "arXiv",
-      "reason": "VLM重建PCB原理图基准，工程验证价值高"
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "reason": "企业AI用量翻倍、企业间差距拉大，趋势判断关键"
     },
     {
-      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-      "sourceUrl": "http://arxiv.org/abs/2612.19026v1",
-      "source": "arXiv",
-      "reason": "智能体经济多智能体交互基准，前瞻性强"
+      "title": "3 things we learned from 60 million AI interactions",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "reason": "6000万次交互揭示AI渗透八成职业，数据罕见"
     },
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "sourceUrl": "http://arxiv.org/abs/2612.19018v1",
-      "source": "arXiv",
-      "reason": "超图记忆演进，直击LLM上下文工程痛点"
+      "title": "How scientists really use AI, according to new data",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "reason": "谷歌与MIT实证科学家真实用法，破除想象"
     },
     {
-      "title": "EigenMark : Robust and Undetectable Image Watermarking",
-      "sourceUrl": "http://arxiv.org/abs/2612.19030v1",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "sourceUrl": "http://arxiv.org/abs/2612.22939v1",
       "source": "arXiv",
-      "reason": "扩散模型鲁棒不可检测水印，实用且及时"
+      "reason": "多轮对话失败机制解剖，直击LLM部署痛点"
     }
   ],
-  "trendSummary": "本周AI研究更重落地与验证，多智能体协作、机器人与科学发现成焦点，图像水印和模型安全也受关注。"
+  "trendSummary": "本周AI圈聚焦具身智能与机器人落地，同时企业间应用差距加速拉大，轻量化模型与真实场景数据研究受关注。"
 }
