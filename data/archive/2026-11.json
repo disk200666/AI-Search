@@ -29416,7 +29416,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 19,
     "firstSeen": "2026-11-12T03:00:44.949Z",
     "fetchedAt": null,
     "tier": 2
@@ -30642,7 +30642,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 15,
+    "heat": 16,
     "firstSeen": "2026-11-12T03:00:44.949Z",
     "fetchedAt": null,
     "tier": 2
@@ -35164,7 +35164,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-14T02:27:21.612Z",
     "fetchedAt": null,
     "tier": 2
@@ -40391,7 +40391,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 15,
+    "heat": 16,
     "firstSeen": "2026-11-17T04:29:30.905Z",
     "fetchedAt": null,
     "tier": 2
@@ -44198,7 +44198,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:54:10.569Z",
     "fetchedAt": null,
     "tier": 1
@@ -49403,7 +49403,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 20,
+    "heat": 21,
     "firstSeen": "2026-11-19T03:29:25.891Z",
     "fetchedAt": null,
     "tier": 2
@@ -57372,7 +57372,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 16,
+    "heat": 17,
     "firstSeen": "2026-11-29T03:03:16.422Z",
     "fetchedAt": null,
     "tier": 2
@@ -58347,7 +58347,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 5823,
+    "engagement": 5888,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -59562,7 +59562,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-24T06:04:39.438Z",
     "fetchedAt": null,
     "tier": 1
@@ -59651,7 +59651,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-24T06:04:39.438Z",
     "fetchedAt": null,
     "tier": 1
@@ -60716,7 +60716,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-24T06:04:39.438Z",
     "fetchedAt": null,
     "tier": 1
@@ -68329,7 +68329,7 @@
     "origin": "hackernews",
     "aiNote": "AI自主调度算力做实验，科研自动化迈出关键一步。",
     "image": null,
-    "heat": 17,
+    "heat": 18,
     "firstSeen": "2026-11-27T04:15:38.811Z",
     "fetchedAt": null,
     "tier": 2
@@ -70067,7 +70067,7 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 60,
+    "engagement": 61,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -71639,12 +71639,12 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 8742,
+    "engagement": 8859,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-28T03:54:38.107Z",
     "fetchedAt": null,
     "tier": 2
@@ -73344,7 +73344,7 @@
     "origin": "hackernews",
     "aiNote": "谷歌账号因使用Gemini被封，暴露AI服务与账号体系捆绑的风险。",
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-30T03:27:15.954Z",
     "fetchedAt": null,
     "tier": 2
@@ -74315,7 +74315,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1344,
+    "engagement": 1349,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
