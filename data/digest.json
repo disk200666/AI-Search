@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:59:07.384Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:16:53.427Z",
   "picks": [
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI",
-      "reason": "GPT-Live-1.2全双工视频，多模态交互重大升级"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic收紧AI研究防护，引发科学自由争议"
+      "reason": "OpenAI 发布 GPT-Live-1.2，支持全双工视频，属于重要产品升级"
     },
     {
       "title": "Mathematical proof discovery with Gemini",
       "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "source": "Google Research",
-      "reason": "Gemini数学证明发现，AI科研能力突破"
+      "reason": "Gemini 在数学证明发现上的进展，代表推理能力的前沿突破"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic 扩大 AI 研究安全防护，涉及行业治理方向"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
-      "reason": "OpenAI量化人类对AI科研的监督，治理新范式"
+      "reason": "OpenAI 量化人类对 AI 研究的监督，关注代理自主性风险"
     },
     {
-      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5",
-      "source": "Meta AI",
-      "reason": "Meta探究模型能否超越计数与组合推理"
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "reason": "Anthropic 被指威胁科学自由，引发关于 AI 研究限制的争议"
     }
   ],
-  "trendSummary": "本周AI圈聚焦科研自主权之争，模型推理能力与安全边界同步受关注，智能体时代的科研工具加速落地。"
+  "trendSummary": "本周AI圈围绕内容抓取与授权争议升温，模型推理能力与科研突破同步推进，企业加速布局智能体。"
 }
