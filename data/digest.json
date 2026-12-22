@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T01:16:53.427Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:20:31.675Z",
   "picks": [
     {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "reason": "OpenAI 发布 GPT-Live-1.2，支持全双工视频，属于重要产品升级"
-    },
-    {
-      "title": "Mathematical proof discovery with Gemini",
-      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "Google Research",
-      "reason": "Gemini 在数学证明发现上的进展，代表推理能力的前沿突破"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic 扩大 AI 研究安全防护，涉及行业治理方向"
+      "reason": "给AI自我改进设速度上限，治理议题首次落地"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "reason": "OpenAI 量化人类对 AI 研究的监督，关注代理自主性风险"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "reason": "Anthropic 被指威胁科学自由，引发关于 AI 研究限制的争议"
+      "reason": "Opus 5.6与Sonnet 5.6发布，新旗舰模型"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "source": "Anthropic",
+      "reason": "Claude宪法更新，对齐规则重大调整"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "reason": "GPT-6.2 Cyber专注漏洞研究，安全模型新线"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "HuggingFace Blog",
+      "reason": "端侧推理提速4.5倍，手机笔记本可用"
     }
   ],
-  "trendSummary": "本周AI圈围绕内容抓取与授权争议升温，模型推理能力与科研突破同步推进，企业加速布局智能体。"
+  "trendSummary": "本周AI圈聚焦自我改进与对齐安全，端侧推理提速与太空网络加固同步推进。"
 }
