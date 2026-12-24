@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T02:21:54.046Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:39:43.236Z",
   "picks": [
     {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "title": "Tools for building a golden library for all of mathematics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
       "source": "Anthropic",
-      "reason": "首次试点AI自我改进限速，治理议题重要"
+      "reason": "Anthropic构建数学形式化库，基础研究价值高"
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "reason": "OpenAI公开安全案例机制，训练启停标准"
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "sourceUrl": "http://arxiv.org/abs/2612.38306v1",
+      "source": "arXiv",
+      "reason": "内置世界模型的零样本机器人智能体，方向新颖"
     },
     {
-      "title": "Updating Claude’s constitution",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "source": "Anthropic",
-      "reason": "Claude宪法更新，对齐规则重大调整"
+      "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
+      "sourceUrl": "http://arxiv.org/abs/2612.38250v1",
+      "source": "arXiv",
+      "reason": "临床试验全周期LLM评测基准，落地意义强"
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "reason": "DeepMind为AI代理引入实时安全监督"
+      "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+      "sourceUrl": "http://arxiv.org/abs/2612.38286v1",
+      "source": "arXiv",
+      "reason": "LLM结合数值求解器做合规法律决策，交叉创新"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "reason": "GPT-6.3 Astra落地金融服务场景"
+      "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
+      "sourceUrl": "http://arxiv.org/abs/2612.38239v1",
+      "source": "arXiv",
+      "reason": "不确定性引导跨模型咨询，推理协作新思路"
     }
   ],
-  "trendSummary": "本周AI圈聚焦金融与科研场景落地，同时安全护栏和智能体监管成为热议焦点。"
+  "trendSummary": "本周热点集中在数学工具库建设、机器人零样本操作、LLM路由与法律决策等方向，AI正加速向专业领域落地。"
 }
