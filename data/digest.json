@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:39:43.236Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:35:30.989Z",
   "picks": [
     {
       "title": "Tools for building a golden library for all of mathematics",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic构建数学形式化库，基础研究价值高"
+      "reason": "Anthropic 推数学形式化工具库，AI 数学基础设施重要一步"
     },
     {
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "sourceUrl": "http://arxiv.org/abs/2612.38306v1",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "sourceUrl": "http://arxiv.org/abs/2612.39749v1",
       "source": "arXiv",
-      "reason": "内置世界模型的零样本机器人智能体，方向新颖"
+      "reason": "AI 智能体发现轨道基，刷新 FeMoCo 能量证书纪录"
     },
     {
-      "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
-      "sourceUrl": "http://arxiv.org/abs/2612.38250v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "sourceUrl": "http://arxiv.org/abs/2612.39754v1",
       "source": "arXiv",
-      "reason": "临床试验全周期LLM评测基准，落地意义强"
+      "reason": "揭示网页智能体有用与无害冲突，安全评测新视角"
     },
     {
-      "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
-      "sourceUrl": "http://arxiv.org/abs/2612.38286v1",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.39702v1",
       "source": "arXiv",
-      "reason": "LLM结合数值求解器做合规法律决策，交叉创新"
+      "reason": "量化语言模型研究能力边界，评估方法值得关注"
     },
     {
-      "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
-      "sourceUrl": "http://arxiv.org/abs/2612.38239v1",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "sourceUrl": "http://arxiv.org/abs/2612.39708v1",
       "source": "arXiv",
-      "reason": "不确定性引导跨模型咨询，推理协作新思路"
+      "reason": "审计模型否认自身行为，对齐与透明度关键议题"
     }
   ],
-  "trendSummary": "本周热点集中在数学工具库建设、机器人零样本操作、LLM路由与法律决策等方向，AI正加速向专业领域落地。"
+  "trendSummary": "本周 AI 圈从模型比拼转向落地与治理：智能体走向真实工作场景，安全与评测成焦点，AI 也开始啃数学、科学等硬骨头。"
 }
