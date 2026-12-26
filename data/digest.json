@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T02:35:30.989Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:21:33.021Z",
   "picks": [
     {
-      "title": "Tools for building a golden library for all of mathematics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic 推数学形式化工具库，AI 数学基础设施重要一步"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "reason": "英伟达宣布转型前沿模型公司，产业格局信号强"
     },
     {
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-      "sourceUrl": "http://arxiv.org/abs/2612.39749v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
       "source": "arXiv",
-      "reason": "AI 智能体发现轨道基，刷新 FeMoCo 能量证书纪录"
+      "reason": "免训练场景编辑，交互式世界模型实用新方向"
     },
     {
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "sourceUrl": "http://arxiv.org/abs/2612.39754v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
       "source": "arXiv",
-      "reason": "揭示网页智能体有用与无害冲突，安全评测新视角"
+      "reason": "多智能体持续科研至闭环，长程研究范式值得关注"
     },
     {
-      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.39702v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
       "source": "arXiv",
-      "reason": "量化语言模型研究能力边界，评估方法值得关注"
+      "reason": "跨异构模拟器扩展RL，机器人智能体规模化训练"
     },
     {
-      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-      "sourceUrl": "http://arxiv.org/abs/2612.39708v1",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
       "source": "arXiv",
-      "reason": "审计模型否认自身行为，对齐与透明度关键议题"
+      "reason": "揭示可插拔智能体框架新攻击面，安全警示性强"
     }
   ],
-  "trendSummary": "本周 AI 圈从模型比拼转向落地与治理：智能体走向真实工作场景，安全与评测成焦点，AI 也开始啃数学、科学等硬骨头。"
+  "trendSummary": "本周AI圈聚焦世界模型与强化学习落地，多智能体科研、医疗金融评测及模型偏见审计也成热点。"
 }
