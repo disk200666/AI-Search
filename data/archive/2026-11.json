@@ -29416,7 +29416,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 20,
+    "heat": 19,
     "firstSeen": "2026-11-12T03:00:44.949Z",
     "fetchedAt": null,
     "tier": 2
@@ -38290,7 +38290,7 @@
     "origin": "hackernews",
     "aiNote": "极简实现揭示大模型架构本质，是学习与复现的绝佳范本。",
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-15T01:56:33.831Z",
     "fetchedAt": null,
     "tier": 2
@@ -38743,7 +38743,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 18,
     "firstSeen": "2026-11-15T01:56:33.831Z",
     "fetchedAt": null,
     "tier": 2

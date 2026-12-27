@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T02:21:33.021Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T01:30:59.766Z",
   "picks": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "reason": "英伟达宣布转型前沿模型公司，产业格局信号强"
-    },
-    {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
-      "source": "arXiv",
-      "reason": "免训练场景编辑，交互式世界模型实用新方向"
+      "reason": "开源小模型追平前沿仅需11个月，趋势判断值得关注"
     },
     {
       "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
       "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
       "source": "arXiv",
-      "reason": "多智能体持续科研至闭环，长程研究范式值得关注"
-    },
-    {
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
-      "source": "arXiv",
-      "reason": "跨异构模拟器扩展RL，机器人智能体规模化训练"
+      "reason": "多智能体系统实现从构思到结题的持续科研"
     },
     {
       "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
       "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
       "source": "arXiv",
-      "reason": "揭示可插拔智能体框架新攻击面，安全警示性强"
+      "reason": "揭示LLM智能体框架的新型跨载体组合攻击面"
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv",
+      "reason": "免训练场景编辑，单图生成可探索世界模型"
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "sourceUrl": "http://arxiv.org/abs/2612.41423v1",
+      "source": "arXiv",
+      "reason": "异常病例预测与洞察基准，医疗AI评估新视角"
     }
   ],
-  "trendSummary": "本周AI圈聚焦世界模型与强化学习落地，多智能体科研、医疗金融评测及模型偏见审计也成热点。"
+  "trendSummary": "开源大模型追赶前沿的速度缩至约11个月，世界模型与机器人智能体成新战场，多智能体科研与评测偏见审计同步升温。"
 }
