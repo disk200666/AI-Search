@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T01:30:59.766Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T02:10:01.306Z",
   "picks": [
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "sourceUrl": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "reason": "OpenAI宣称AI解决千禧年难题加强版，数学界震动"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "reason": "特朗普警告芯片出口法案或使台海冲突不可避免"
+    },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "reason": "开源小模型追平前沿仅需11个月，趋势判断值得关注"
+      "reason": "前沿AI约11个月后即落地笔记本级开源模型"
     },
     {
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
-      "source": "arXiv",
-      "reason": "多智能体系统实现从构思到结题的持续科研"
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "sourceUrl": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "source": "The Decoder",
+      "reason": "无需投毒即可在训练提示中植入后门，安全警示"
     },
     {
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
-      "source": "arXiv",
-      "reason": "揭示LLM智能体框架的新型跨载体组合攻击面"
-    },
-    {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
-      "source": "arXiv",
-      "reason": "免训练场景编辑，单图生成可探索世界模型"
-    },
-    {
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "sourceUrl": "http://arxiv.org/abs/2612.41423v1",
-      "source": "arXiv",
-      "reason": "异常病例预测与洞察基准，医疗AI评估新视角"
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "reason": "日本年度词“gyurareru”折射AI抢工作的社会焦虑"
     }
   ],
-  "trendSummary": "开源大模型追赶前沿的速度缩至约11个月，世界模型与机器人智能体成新战场，多智能体科研与评测偏见审计同步升温。"
+  "trendSummary": "本周AI圈：前沿能力约一年后下沉到笔记本级开源模型，AI抢饭碗成社会热词，世界模型、多智能体科研与评测偏见治理成研究主线。"
 }
