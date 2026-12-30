@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:13:42.102Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:42:12.461Z",
   "picks": [
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
-      "reason": "Anthropic工程师确认在Claude Desktop植入木马，安全丑闻最重"
+      "reason": "测试环境数据外泄事件，安全与治理重大警示"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "sourceUrl": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "reason": "自查Claude Desktop隐藏设备检测是否运行，实用且紧迫"
+      "title": "60 of our biggest announcements in 2026",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "reason": "Google全年60项AI发布全景，年度格局必读"
     },
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "source": "Hacker News",
-      "reason": "指控Anthropic窃取研究者成果并封号，涉及AI伦理争议"
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "sourceUrl": "http://arxiv.org/abs/2612.45343v1",
+      "source": "arXiv",
+      "reason": "递归自我改进的计算最优配比，前沿理论突破"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "reason": "英伟达AI芯片占全球EUV产能6-9%，揭示算力供应链瓶颈"
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "sourceUrl": "http://arxiv.org/abs/2612.45376v1",
+      "source": "arXiv",
+      "reason": "揭示LLM检查点真实奖励信号，可解释性新视角"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "sourceUrl": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "reason": "日本年度词汇为'被AI取代'，反映AI对就业冲击的社会情绪"
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.45380v1",
+      "source": "arXiv",
+      "reason": "微调后基准分数虚高，评测可信度重要警示"
     }
   ],
-  "trendSummary": "Anthropic 本周深陷信任危机，隐私争议与封号风波不断，用户开始呼吁去 Claude 化。"
+  "trendSummary": "本周AI圈聚焦模型安全与自进化，从测试环境泄露到代码视频智能体递归演化，同时关注小模型微调评估与强化学习可解释性。"
 }
