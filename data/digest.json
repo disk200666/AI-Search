@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:43:34.670Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T02:46:03.516Z",
   "picks": [
     {
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "sourceUrl": "http://arxiv.org/abs/2612.47176v1",
-      "source": "arXiv",
-      "reason": "Toner改进Muon与AdamW优化器，训练效率方向值得关注"
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "sourceUrl": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "reason": "AI模拟微观缺陷，或突破聚变磁体性能瓶颈"
     },
     {
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "sourceUrl": "http://arxiv.org/abs/2612.47153v1",
-      "source": "arXiv",
-      "reason": "去中心化LLM推理中的木马节点攻击，安全风险警示性强"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "reason": "ChatGPT桌面版上传本地代码，隐私与训练争议"
     },
     {
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "sourceUrl": "http://arxiv.org/abs/2612.47105v1",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "sourceUrl": "http://arxiv.org/abs/2612.49156v1",
       "source": "arXiv",
-      "reason": "EchoCUA以无损推测加速电脑操作智能体，实用性强"
+      "reason": "上下文校准实现跨个体物种通用运动解码"
     },
     {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "sourceUrl": "http://arxiv.org/abs/2612.47164v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "sourceUrl": "http://arxiv.org/abs/2612.49157v1",
       "source": "arXiv",
-      "reason": "WoRV-0实现带记忆与推理的原生机器人控制，前沿探索"
+      "reason": "人形机器人全身拟人智能，具身智能新进展"
     },
     {
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "sourceUrl": "http://arxiv.org/abs/2612.47136v1",
+      "title": "Steering and certified editing with nearest prototypes",
+      "sourceUrl": "http://arxiv.org/abs/2612.49148v1",
       "source": "arXiv",
-      "reason": "用4D运动证据支撑视频理解，直击VLM空间推理短板"
+      "reason": "原型编辑实现模型事实修正与隐藏状态可控"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型优化与安全：Muon/AdamW改进、流匹配与机器人控制研究升温，同时关注去中心化推理中的木马风险。"
+  "trendSummary": "本周AI圈聚焦模型厂商的桌面端能力与安全治理，同时AI加速聚变磁体、气象预报和机器人全身智能等科研落地。"
 }
